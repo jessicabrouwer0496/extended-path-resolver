@@ -1,6 +1,6 @@
 {
   "name": "extended-path-resolver",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "A Node.js path resolver that preserves trailing dots, spaces, and NTFS alternate data stream suffixes.",
   "type": "module",
   "main": "src/index.js",
